@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastre-se</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <img src="imagens/bilhete-unico-logo-png_seeklogo-19421.png" alt="Bilhete Único" width="50">
+        <span class="header-divider"></span>
+        <img src="imagens/logo-vertical-cor.png" alt="SPTrans" width="50">
+        <img src="imagens/prefeitura-taboao-logo.png" alt="Prefeitura de Taboão da Serra" width="60">
+    </header>
+    <main class="page">
+        <section class="card-form">
+            <div class="card-header">
+                <h2>Cadastro</h2>
+
+                <div class="steps" aria-label="Etapas do cadastro">
+                    <span class="step active"></span>
+                    <span class="step"></span>
+                    <span class="step"></span>
+                    <span class="step"></span>
+                    <span class="step"></span>
+                    <span class="step"></span>
+                    <span class="step"></span>
+                </div>
+            </div>
+
+            <p>1. Identificação</p>
+
+            <form action="#">
+
+                <div class="nationality">
+                    <p>Nacionalidade</p>
+
+                    <div class="nationality-options">
+                        <button type="button" class="active">Brasileiro(a)</button>
+                        <button type="button">Estrangeiro(a)</button>
+                    </div>
+                </div>
+
+                <div class="input-box">
+                    <label for="gender">Gênero</label>
+                    <select id="gender" name="gender" required>
+                        <option value="" disabled selected>Selecione</option>
+                        <option value="homem-cisgenero">Homem cisgênero</option>
+                        <option value="mulher-cisgenero">Mulher cisgênero</option>
+                        <option value="homem-transgenero">Homem transgênero</option>
+                        <option value="mulher-transgenero">Mulher transgênero</option>
+                        <option value="nao-binario">Não binário</option>
+                        <option value="outro">Outro</option>
+                    </select>
+                </div>
+
+                <div class="input-box">
+                    <label for="nome">Nome</label>
+                    <input type="text" name="nome" id="nome" placeholder="Nome">
+                </div>
+
+                <div class="input-box-row">
+                    <div class="input-box">
+                        <label for="cpf">CPF</label>
+                        <input type="text" name="cpf" id="cpf" placeholder="CPF" inputmode="numeric" maxlength="14"
+                            required>
+                    </div>
+
+                    <div class="input-box">
+                        <label for="birthdate">Data de nascimento</label>
+                        <input type="date" id="birthdate" name="birthdate" required>
+                    </div>
+                </div>
+
+                <div class="input-box">
+                    <label for="document-type">Tipo de documento</label>
+                    <select id="document-type" name="document-type" required>
+                        <option value="rg" selected>RG</option>
+                        <option value="certidao">Certidão de nascimento</option>
+                        <option value="cin">CIN (Carteira de Identificação Nacional)</option>
+                    </select>
+                </div>
+
+                <div class="input-box-row">
+                    <div class="input-box">
+                        <label for="document-number">Nº do documento</label>
+                        <input type="text" id="document-number" name="document-number" placeholder="Nº do documento">
+                    </div>
+
+                    <div class="input-box">
+                        <label for="document-digit">Dígito do documento</label>
+                        <input type="text" id="document-digit" name="document-digit" placeholder="Dígito do documento">
+                    </div>
+                </div>
+
+                <div class="input-box-row">
+                    <div class="input-box">
+                        <label for="issuing-agency">Órgão expedidor</label>
+                        <select name="issuing-agency" id="issuing-agency">
+                            <option value="" disabled selected>Selecione</option>
+                            <option value="ssp">SSP</option>
+                        </select>
+                    </div>
+
+                    <div class="input-box">
+                        <label for="issuing-state">Estado de emissão</label>
+                        <select name="issuing-state" id="issuing-state">
+                            <option value="" disabled selected>Selecione</option>
+                            <option value="sp">São Paulo</option>
+                            <option value="rj">Rio de janeiro</option>
+                            <option value="ba">Bahia</option>
+                            <option value="mg">Minas Gerais</option>
+                            <option value="rs">Rio Grande do Sul</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="input-box">
+                    <label for="issue-date">Data de emissão</label>
+                    <input type="date" id="issue-date" name="issue-date" required>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn-secondary">Voltar</button>
+                    <button type="submit" class="btn-primary">Próximo</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="hero-content">
+            <div class="hero-text">
+                <h1>
+                    Bem-vindo(a) ao <br>
+                    Site de Atendimento da SPTrans
+                </h1>
+                <p>
+                    Facilidade e conveniência para quem utiliza o <br>
+                    transporte público de São Paulo
+                </p>
+            </div>
+
+            <div class="hero-visual">
+                <div class="decor-circle"></div>
+                <div class="decor-shape"></div>
+
+                <article class="feature-card feature-balance">
+                    <img src="imagens/cartao-de-credito.png" alt="">
+                    <div>
+                        <h3>Consulta saldo</h3>
+                        <p>Consulte o saldo e extratos detalhados do seu cartão.</p>
+                    </div>
+                </article>
+
+                <img src="imagens/mulher.png" alt="Mulher segurando cartão e celular" class="hero-person">
+
+                <article class="feature-card feature-benefits">
+                    <img src="imagens/cartao-de-debito.png" alt="">
+                    <div>
+                        <h3>Gerenciar benefícios</h3>
+                        <p>Solicite o Bilhete Único e gerencie os seus benefícios.</p>
+                    </div>
+                </article>
+
+                <article class="feature-card feature-ticket">
+                    <img src="imagens/cartao.png" alt="">
+                    <div>
+                        <h3>Bilhete Único</h3>
+                        <p>Solicite ou cancele seu Bilhete Único de forma rápida e segura.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+</body>
+
+</html>
