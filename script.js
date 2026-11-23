@@ -3,6 +3,24 @@ const foreignerButton = document.getElementById("foreigner");
 
 const documentType = document.getElementById("document-type");
 
+const documentDigitField = document.getElementById("document-digit-field");
+const issuingAgencyField = document.getElementById("issuing-agency-field");
+const issuingStateField = document.getElementById("issuing-state-field");
+const issueDateField = document.getElementById("issue-date-field");
+
+function updateDocumentFields() {
+    const selectedDocument = documentType.value;
+
+    const showDocumentDetails =
+        selectedDocument === "rg" || selectedDocument === "rne";
+
+    documentDigitField.hidden = !showDocumentDetails;
+    issuingAgencyField.hidden = !showDocumentDetails;
+    issuingStateField.hidden = !showDocumentDetails;
+
+    issueDateField.hidden = selectedDocument === "certidao";
+}
+
 foreignerButton.addEventListener("click", function () {
     brazilianButton.classList.remove("active");
     foreignerButton.classList.add("active");
@@ -11,6 +29,8 @@ foreignerButton.addEventListener("click", function () {
         <option value="rne">RNE/RNM</option>
         <option value="passport">Passaporte</option>
     `;
+
+    updateDocumentFields();
 });
 
 brazilianButton.addEventListener("click", function () {
@@ -22,4 +42,10 @@ brazilianButton.addEventListener("click", function () {
         <option value="cin">CIN</option>
         <option value="certidao">Certidão</option>
     `;
+
+    updateDocumentFields();
 });
+
+documentType.addEventListener("change", updateDocumentFields);
+
+updateDocumentFields();
