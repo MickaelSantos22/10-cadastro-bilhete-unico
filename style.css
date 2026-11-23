@@ -242,8 +242,9 @@ body {
 
 .hero-visual {
     position: relative;
-    width: 500px;
+    width: min(100%, 500px);
     height: 350px;
+    margin-inline: auto;
 }
 
 .hero-person {
@@ -357,6 +358,12 @@ body {
 @media (max-width: 520px) {
     .site-header {
         gap: 16px;
+
+    }
+
+    .input-box-row,
+    .form-actions {
+        grid-template-columns: minmax(0, 1fr);
     }
 
     .page {
@@ -365,6 +372,7 @@ body {
 
     .card-form {
         padding: 20px;
+        width: 100%;
     }
 
     .input-box-row,
@@ -383,5 +391,10 @@ body {
 
     .hero-person {
         width: 230px;
+    }
+
+    .input-box input,
+    .input-box select {
+        min-width: 0;
     }
 }
