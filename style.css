@@ -21,7 +21,13 @@ body {
     display: flex;
     align-items: center;
     gap: 24px;
-    padding: 32px 0 0 80px;
+    padding: 24px clamp(16px, 4vw, 80px) 0;
+}
+
+.site-header img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
 }
 
 .header-divider {
@@ -227,7 +233,7 @@ body {
 }
 
 .hero-text h1 {
-    font-size: 26px;
+    font-size: clamp(20px, 2vw, 26px);
     line-height: 1.15;
     color: #30323a;
     font-weight: 700;
@@ -358,7 +364,6 @@ body {
 @media (max-width: 520px) {
     .site-header {
         gap: 16px;
-
     }
 
     .input-box-row,
@@ -396,5 +401,64 @@ body {
     .input-box input,
     .input-box select {
         min-width: 0;
+    }
+
+    .hero-visual {
+        width: 100%;
+        max-width: 380px;
+        height: 310px;
+    }
+
+    .hero-person {
+        width: 210px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .decor-circle {
+        width: 230px;
+        height: 230px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .decor-shape {
+        left: 50%;
+        transform: translateX(-50%) rotate(-12deg);
+    }
+
+    .feature-card {
+        width: 165px;
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .feature-card img {
+        width: 28px;
+        height: 28px;
+    }
+
+    .feature-card h3 {
+        font-size: 12px;
+    }
+
+    .feature-card p {
+        font-size: 10px;
+    }
+
+    .feature-balance {
+        left: 0;
+        top: 10px;
+    }
+
+    .feature-benefits {
+        right: 0;
+        top: 100px;
+    }
+
+    .feature-ticket {
+        left: 50%;
+        bottom: 0;
+        transform: translateX(-50%);
     }
 }
