@@ -1,48 +1,25 @@
 const brazilianButton = document.getElementById("brazilian");
 const foreignerButton = document.getElementById("foreigner");
 
-const cpfInput = document.getElementById("cpf");
 const documentType = document.getElementById("document-type");
 
-brazilianButton.addEventListener("click", () => {
-
-    brazilianButton.classList.add("active");
-    foreignerButton.classList.remove("active");
-
-});
-
-foreignerButton.addEventListener("click", () => {
-
-    foreignerButton.classList.add("active");
+foreignerButton.addEventListener("click", function () {
     brazilianButton.classList.remove("active");
+    foreignerButton.classList.add("active");
 
+    documentType.innerHTML = `
+        <option value="rne">RNE/RNM</option>
+        <option value="passport">Passaporte</option>
+    `;
 });
 
-function selectNationality(nationality) {
+brazilianButton.addEventListener("click", function () {
+    foreignerButton.classList.remove("active");
+    brazilianButton.classList.add("active");
 
-    if (nationality === "brazilian") {
-
-        brazilianButton.classList.add("active");
-        foreignerButton.classList.remove("active");
-
-        cpfInput.disabled = false;
-
-    } else {
-
-        foreignerButton.classList.add("active");
-        brazilianButton.classList.remove("active");
-
-        cpfInput.disabled = true;
-        cpfInput.value = "";
-
-    }
-
-}
-
-brazilianButton.addEventListener("click", () => {
-    selectNationality("brazilian");
-});
-
-foreignerButton.addEventListener("click", () => {
-    selectNationality("foreigner");
+    documentType.innerHTML = `
+        <option value="rg">RG</option>
+        <option value="cin">CIN</option>
+        <option value="certidao">Certidão</option>
+    `;
 });

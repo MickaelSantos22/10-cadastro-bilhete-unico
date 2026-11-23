@@ -78,10 +78,11 @@
 
                 <div class="input-box">
                     <label for="document-type">Tipo de documento</label>
-                    <select id="document-type" name="document-type" required>
-                        <option value="rg" selected>RG</option>
-                        <option value="certidao">Certidão de nascimento</option>
-                        <option value="cin">CIN (Carteira de Identificação Nacional)</option>
+
+                    <select id="document-type">
+                        <option value="rg">RG</option>
+                        <option value="cin">CIN</option>
+                        <option value="certidao">Certidão</option>
                     </select>
                 </div>
 
@@ -91,14 +92,14 @@
                         <input type="text" id="document-number" name="document-number" placeholder="Nº do documento">
                     </div>
 
-                    <div class="input-box">
+                    <div class="input-box" id="document-digit-field">
                         <label for="document-digit">Dígito do documento</label>
                         <input type="text" id="document-digit" name="document-digit" placeholder="Dígito do documento">
                     </div>
                 </div>
 
                 <div class="input-box-row">
-                    <div class="input-box">
+                    <div class="input-box" id="issuing-agency-field">
                         <label for="issuing-agency">Órgão expedidor</label>
                         <select name="issuing-agency" id="issuing-agency">
                             <option value="" disabled selected>Selecione</option>
@@ -106,12 +107,12 @@
                         </select>
                     </div>
 
-                    <div class="input-box">
+                    <div class="input-box" id="issuing-state-field">
                         <label for="issuing-state">Estado de emissão</label>
                         <select name="issuing-state" id="issuing-state">
                             <option value="" disabled selected>Selecione</option>
                             <option value="sp">São Paulo</option>
-                            <option value="rj">Rio de janeiro</option>
+                            <option value="rj">Rio de Janeiro</option>
                             <option value="ba">Bahia</option>
                             <option value="mg">Minas Gerais</option>
                             <option value="rs">Rio Grande do Sul</option>
@@ -119,7 +120,7 @@
                     </div>
                 </div>
 
-                <div class="input-box">
+                <div class="input-box" id="issue-date-field">
                     <label for="issue-date">Data de emissão</label>
                     <input type="date" id="issue-date" name="issue-date" required>
                 </div>
