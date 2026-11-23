@@ -344,9 +344,9 @@ body {
     }
 
     .page {
-        grid-template-columns: 1fr;
-        gap: 40px;
-        padding: 32px 24px;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 56px;
+        padding: 32px 24px 48px;
     }
 
     .card-form {
@@ -499,15 +499,16 @@ body {
     }
 
     .feature-balance {
-        left: 0;
+        left: 10;
     }
 
     .feature-benefits {
-        right: 0;
+        right: 10;
     }
 
     .feature-ticket {
         left: 50%;
+        bottom: 0;
         transform: translateX(-50%);
     }
 }
